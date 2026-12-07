@@ -96,6 +96,12 @@ const Login = () => {
                     </button>
                 </form>
 
+                <div className="mt-6 rounded-xl border border-brand-green/15 bg-brand-cream p-4 text-center">
+                    <Link to="/demo" className="font-bold text-brand-green underline underline-offset-4">
+                        <T>Try a sample without signing in</T>
+                    </Link>
+                </div>
+
                 <div className="mt-8 text-center">
                     <p className="text-sm text-brand-olive font-medium">
                         <T>Don't have an account?</T>{' '}
