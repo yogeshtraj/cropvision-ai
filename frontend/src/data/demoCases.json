@@ -1,0 +1,58 @@
+[
+  {
+    "id": "humid-field",
+    "label": "Warm, humid field",
+    "inputs": {
+      "N": 85,
+      "P": 45,
+      "K": 42,
+      "temperature": 23,
+      "humidity": 84,
+      "ph": 6.5,
+      "rainfall": 220
+    },
+    "crop": "Rice",
+    "factors": [
+      {
+        "feature": "rainfall",
+        "impact": 3.1334
+      },
+      {
+        "feature": "K",
+        "impact": 1.9969
+      },
+      {
+        "feature": "N",
+        "impact": 1.4426
+      }
+    ]
+  },
+  {
+    "id": "dry-field",
+    "label": "Cooler, drier field",
+    "inputs": {
+      "N": 40,
+      "P": 65,
+      "K": 80,
+      "temperature": 18,
+      "humidity": 17,
+      "ph": 7.2,
+      "rainfall": 75
+    },
+    "crop": "Chickpea (Gram)",
+    "factors": [
+      {
+        "feature": "humidity",
+        "impact": 9.406
+      },
+      {
+        "feature": "ph",
+        "impact": 0.9128
+      },
+      {
+        "feature": "K",
+        "impact": 0.5747
+      }
+    ]
+  }
+]
