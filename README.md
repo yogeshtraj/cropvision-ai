@@ -4,6 +4,12 @@
 
 ---
 
+## Try the public demo
+
+Choose **Try a sample without signing in** on the login screen, or open `/demo` on your frontend deployment. Compare two sample fields, see the recommended crop, and read the three strongest signed SHAP contributions. The public demo needs no backend, weather API, location access, or account; it uses saved outputs for synthetic inputs, not a live prediction.
+
+If you update the model, regenerate the demo examples from the repository root with `python ml_model/generate_demo_cases.py` in the same environment as the ML service, then review the generated JSON diff before committing.
+
 ## Table of Contents
 
 1. [Project Overview](#1-project-overview)
