@@ -6,6 +6,7 @@ import { Toaster } from 'react-hot-toast';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
+import Demo from './pages/Demo';
 import Recommend from './pages/Recommend';
 import History from './pages/History';
 import Login from './pages/Login';
@@ -32,6 +33,7 @@ const AppContent = () => {
       <main className="flex-grow">
         <AnimatePresence mode="wait">
           <Routes location={location} key={location.pathname}>
+            <Route path="/demo" element={<Demo />} />
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
 
